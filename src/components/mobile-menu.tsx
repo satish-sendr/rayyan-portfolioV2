@@ -87,6 +87,19 @@ export default function MobileMenu() {
             </NavLink>
           </li>
           <li>
+            <NavLink
+              to="/todo"
+              className={({ isActive }) =>
+                `block py-2 hover-target hover:text-gray-500 transition-colors ${
+                  isActive ? "font-medium" : ""
+                }`
+              }
+              onClick={toggleMenu}
+            >
+              Todo
+            </NavLink>
+          </li>
+          <li>
             <a
               href={socialLinks.linkedin}
               className="block py-2 hover-target hover:text-gray-500 transition-colors"

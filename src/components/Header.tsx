@@ -60,6 +60,16 @@ export default function Header() {
             </li>
             <li>
               <NavLink
+                to="/todo"
+                className={({ isActive }) =>
+                  `filter-btn hover-target ${isActive ? "active" : ""}`
+                }
+              >
+                Todo
+              </NavLink>
+            </li>
+            <li>
+              <NavLink
                 to={socialLinks.linkedin}
                 target="_blank"
                 rel="noopener noreferrer"
