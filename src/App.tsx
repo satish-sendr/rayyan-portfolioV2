@@ -6,6 +6,7 @@ import About from "./pages/About";
 import Contact from "./pages/Contact";
 import Home from "./pages/Home";
 import Projects from "./pages/Projects";
+import Todo from "./pages/Todo";
 
 function App() {
   // For document metadata
@@ -25,6 +26,7 @@ function App() {
           <Route path="projects" element={<Projects />} />
           <Route path="home" element={<Home />} />
           <Route path="contact" element={<Contact />} />
+          <Route path="todo" element={<Todo />} />
         </Route>
       </Routes>
     </BrowserRouter>
